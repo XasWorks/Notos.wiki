@@ -2,7 +2,7 @@ Welcome to the Notos Wiki!
 
 These pages aim to explain the details on the Notos' robot a bit further, and provide more technical details for those interested in how the robot does its magic.
 
-[[Let's see ... |Test Page!# Maybe]]
+[[Let's see ... |Test Page! # Maybe]]
 
 # Sensors:
 - [[Line Following (Pololu Reflectance Sensor Array)|Sensors#Line-Follow Sensor]]
